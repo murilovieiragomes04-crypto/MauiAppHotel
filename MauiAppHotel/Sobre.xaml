@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Sobre"
+             Title="Sobre"
+            NavigationPage.HasNavigationBar="False">
+    <VerticalStackLayout
+        Padding="10"
+        Margin="10">
+        <Label 
+            Text="Sobre"
+            FontFamily="Ubuntu-Regular"
+            FontSize="30"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"/>
+
+        <Label
+            Text="Murilo Vieira Gomes 2025"
+            FontFamily="Ubuntu-Italic"
+            BackgroundColor="{StaticResource Gray200}"
+            />
+            
+    </VerticalStackLayout>
+</ContentPage>

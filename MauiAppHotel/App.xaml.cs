@@ -7,7 +7,8 @@ namespace MauiAppHotel
         {
             InitializeComponent();
 
-            MainPage = new AppShell();
+            MainPage = new NavigationPage(new Views.ContratacaoHospedagem());
+            //MainPage = new NavigationPage(new Sobre());
         }
 
         protected override Window CreateWindow(IActivationState? activationState)
